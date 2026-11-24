@@ -1,0 +1,49 @@
+.movieList {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  text-align: left;
+}
+
+
+.movie-categories {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.section-head {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.section-head p {
+  color: #a0a8bc;
+}
+
+p {
+  font-size: 14px;
+  color: #a0a0a0;
+  margin: 0;
+}
+
+
+@media (max-width: 1000px) {
+  .list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 800px) {
+  .list {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+}

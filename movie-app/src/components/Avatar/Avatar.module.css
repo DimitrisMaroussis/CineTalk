@@ -1,0 +1,20 @@
+.avatar {
+  flex-shrink: 0;
+  display: inline-grid;
+  place-items: center;
+  border-radius: 50%;
+  font-weight: 700;
+  color: #fff;
+}
+
+.stack {
+  display: inline-flex;
+}
+
+.stack .avatar {
+  border: 2px solid var(--surface);
+}
+
+.stack .avatar + .avatar {
+  margin-left: -8px;
+}
